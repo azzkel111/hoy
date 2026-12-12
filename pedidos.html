@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PETROPERÚ Conecta - Mis pedidos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/stilos.css">
+  <script src="./js/iteraccion.js" defer></script>
+</head>
+<body data-screen="orders">
+
+  <div class="device-frame">
+    <header class="top-brand-bar">
+      <a href="./index.html" class="brand-logo" aria-label="PETROPERÚ Conecta">
+        <svg class="pump-svg" width="38" height="40" viewBox="0 0 40 42" fill="none">
+          <rect x="6" y="7" width="18" height="28" rx="3" fill="#e11d21"/>
+          <rect x="10" y="12" width="10" height="7" rx="1.5" fill="#ffffff"/>
+          <path d="M24 14 L29 14 C31 14 32 15.5 32 17.5 L32 27 C32 28.5 34 28.5 34 27 L34 12 L31 9" stroke="#e11d21" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="4" y="35" width="22" height="3.5" rx="1.5" fill="#e11d21"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-red">PETROPERÚ</span>
+          <span class="brand-navy">Conecta</span>
+        </div>
+      </a>
+
+      <button class="menu-burger" id="menuBurgerBtn" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main class="screen-content orders-content">
+      <div class="orders-heading-row">
+        <svg width="34" height="38" viewBox="0 0 36 40" fill="none">
+          <rect x="6" y="7" width="24" height="29" rx="3.5" fill="#154c79"/>
+          <rect x="12" y="4" width="12" height="5" rx="2" fill="#154c79" stroke="#ffffff" stroke-width="1.5"/>
+          <polyline points="12.5,21.5 16.5,25.5 24,17.5" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h2>Mis pedidos</h2>
+      </div>
+
+      <article class="order-detail-card">
+        <div class="order-card-top">
+          <div>
+            <h3 class="order-number">Pedido #4587</h3>
+            <span class="order-status-pill" id="orderStatusBadge">En proceso</span>
+          </div>
+
+          <svg class="tanker-svg" width="88" height="50" viewBox="0 0 92 52" fill="none">
+            <rect x="6" y="13" width="46" height="21" rx="9" fill="#154c79"/>
+            <path d="M54 19 H68 L74 26 V34 H54 Z" fill="#154c79"/>
+            <rect x="57" y="21.5" width="9" height="6" rx="1.5" fill="#ffffff"/>
+            <rect x="5" y="34" width="72" height="3.5" rx="1.5" fill="#f07d16"/>
+            <circle cx="21" cy="38" r="6" fill="#1e293b"/>
+            <circle cx="21" cy="38" r="2.5" fill="#cbd5e1"/>
+            <circle cx="40" cy="38" r="6" fill="#1e293b"/>
+            <circle cx="40" cy="38" r="2.5" fill="#cbd5e1"/>
+            <circle cx="65" cy="38" r="6" fill="#1e293b"/>
+            <circle cx="65" cy="38" r="2.5" fill="#cbd5e1"/>
+          </svg>
+        </div>
+
+        <div class="order-delivery-row">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <rect x="4" y="6" width="20" height="18" rx="3" stroke="#154c79" stroke-width="2.2"/>
+            <line x1="4" y1="11.5" x2="24" y2="11.5" stroke="#154c79" stroke-width="2.2"/>
+            <line x1="9" y1="3.5" x2="9" y2="7.5" stroke="#154c79" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="19" y1="3.5" x2="19" y2="7.5" stroke="#154c79" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <div class="delivery-text">
+            <span>Entrega estimada:</span>
+            <strong>15/12/2025</strong>
+          </div>
+        </div>
+
+        <button type="button" class="btn-outline-blue" id="viewOrderDetailsBtn">Ver detalles</button>
+
+        <div class="order-extra-info" id="orderExtraInfo" hidden>
+          <p><strong>Producto:</strong> Diésel B5 S50 · 1,500 galones</p>
+          <p><strong>Punto de entrega:</strong> Planta / Estación autorizada Lima</p>
+          <p><strong>Transportista:</strong> Unidad cisterna asignada</p>
+        </div>
+      </article>
+    </main>
+
+    <nav class="bottom-bar">
+      <a href="./index.html" class="tab-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#154c79" stroke-width="2" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9.5z"/>
+        </svg>
+        <span>Inicio</span>
+      </a>
+
+      <a href="./pedidos.html" class="tab-item active-orange">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f07d16" stroke-width="2">
+          <rect x="5" y="4" width="14" height="17" rx="2"/>
+          <path d="M9 4h6v2.5H9z" fill="#f07d16"/>
+          <polyline points="9.5,13.5 11.5,15.5 15,11.5" stroke="#f07d16" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Mis pedidos</span>
+      </a>
+
+      <button type="button" class="tab-item" id="profileTabOrders">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#154c79" stroke-width="2">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M5 20c0-3.5 3.2-6 7-6s7 2.5 7 6" stroke-linecap="round"/>
+        </svg>
+        <span>Mi perfil</span>
+      </button>
+    </nav>
+  </div>
+
+</body>
+</html>

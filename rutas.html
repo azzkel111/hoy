@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PETROPERÚ Conecta - Planifica tu ruta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/stilos.css">
+  <script src="./js/iteraccion.js" defer></script>
+</head>
+<body data-screen="routes">
+
+  <div class="device-frame">
+    <header class="top-brand-bar">
+      <a href="./index.html" class="brand-logo" aria-label="PETROPERÚ Conecta">
+        <svg class="pump-svg" width="38" height="40" viewBox="0 0 40 42" fill="none">
+          <rect x="6" y="7" width="18" height="28" rx="3" fill="#e11d21"/>
+          <rect x="10" y="12" width="10" height="7" rx="1.5" fill="#ffffff"/>
+          <path d="M24 14 L29 14 C31 14 32 15.5 32 17.5 L32 27 C32 28.5 34 28.5 34 27 L34 12 L31 9" stroke="#e11d21" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="4" y="35" width="22" height="3.5" rx="1.5" fill="#e11d21"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-red">PETROPERÚ</span>
+          <span class="brand-navy">Conecta</span>
+        </div>
+      </a>
+
+      <button class="menu-burger" id="menuBurgerBtn" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main class="screen-content routes-content">
+      <div class="route-title-row">
+        <svg width="26" height="32" viewBox="0 0 28 34" fill="none">
+          <path d="M14 2 C7.9 2 3 6.9 3 13 C3 21.2 14 32 14 32 C14 32 25 21.2 25 13 C25 6.9 20.1 2 14 2 Z" fill="#154c79"/>
+          <circle cx="14" cy="13" r="4.5" fill="#ffffff"/>
+        </svg>
+        <h2>Planifica tu ruta</h2>
+      </div>
+
+      <div class="route-inputs-stack">
+        <div class="route-field">
+          <svg width="20" height="24" viewBox="0 0 24 28" fill="none">
+            <path d="M12 2 C7.3 2 3.5 5.8 3.5 10.5 C3.5 17 12 26 12 26 C12 26 20.5 17 20.5 10.5 C20.5 5.8 16.7 2 12 2 Z" fill="#154c79"/>
+            <circle cx="12" cy="10.5" r="3.5" fill="#ffffff"/>
+          </svg>
+          <input type="text" id="originInput" placeholder="Mi ubicación" value="Mi ubicación">
+        </div>
+
+        <div class="route-field">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <line x1="5" y1="3" x2="5" y2="21" stroke="#154c79" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="5" y="4" width="14" height="9" fill="#ffffff" stroke="#154c79" stroke-width="2"/>
+            <rect x="5" y="4" width="4.6" height="4.5" fill="#154c79"/>
+            <rect x="14.2" y="4" width="4.6" height="4.5" fill="#154c79"/>
+            <rect x="9.6" y="8.5" width="4.6" height="4.5" fill="#154c79"/>
+          </svg>
+          <input type="text" id="destinationInput" placeholder="Destino">
+        </div>
+      </div>
+
+      <button type="button" class="btn-orange-full" id="searchRouteBtn">Buscar ruta</button>
+
+      <div class="route-summary-box" id="routeSummaryBox">
+        <div class="map-diagram">
+          <svg width="16" height="20" viewBox="0 0 24 28" fill="none">
+            <path d="M12 2 C7.3 2 3.5 5.8 3.5 10.5 C3.5 17 12 26 12 26 C12 26 20.5 17 20.5 10.5 C20.5 5.8 16.7 2 12 2 Z" fill="#154c79"/>
+            <circle cx="12" cy="10.5" r="3.2" fill="#ffffff"/>
+          </svg>
+          <svg width="78" height="34" viewBox="0 0 78 34" fill="none">
+            <path d="M4 26 C18 6, 36 28, 52 14 C60 7, 68 8, 74 10" stroke="#154c79" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round"/>
+          </svg>
+          <svg width="16" height="20" viewBox="0 0 24 28" fill="none">
+            <path d="M12 2 C7.3 2 3.5 5.8 3.5 10.5 C3.5 17 12 26 12 26 C12 26 20.5 17 20.5 10.5 C20.5 5.8 16.7 2 12 2 Z" fill="#154c79"/>
+            <circle cx="12" cy="10.5" r="3.2" fill="#ffffff"/>
+          </svg>
+        </div>
+
+        <div class="route-lines-text">
+          <p class="route-ready-title" id="routeReadyTitle">Tu ruta lista</p>
+          <div class="skeleton-bar long"></div>
+          <div class="skeleton-bar short"></div>
+        </div>
+      </div>
+    </main>
+
+    <nav class="bottom-bar">
+      <a href="./index.html" class="tab-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#154c79" stroke-width="2" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9.5z"/>
+        </svg>
+        <span>Inicio</span>
+      </a>
+
+      <a href="./rutas.html" class="tab-item active-orange">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f07d16" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 19c-3.5 0-5-1.8-5-3.8 0-2.5 3.5-4.2 8-4.2s8 1.7 8 4.2c0 1.4-1 2.5-2.5 3.1"/>
+          <path d="M15 4c-2.8 0-5 2.2-5 5 0 3.8 5 8 5 8s5-4.2 5-8c0-2.8-2.2-5-5-5z" fill="#f07d16"/>
+          <circle cx="15" cy="9" r="1.8" fill="#ffffff"/>
+        </svg>
+        <span>Rutas</span>
+      </a>
+
+      <button type="button" class="tab-item" id="profileTabRoutes">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#154c79" stroke-width="2">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M5 20c0-3.5 3.2-6 7-6s7 2.5 7 6" stroke-linecap="round"/>
+        </svg>
+        <span>Mi perfil</span>
+      </button>
+    </nav>
+  </div>
+
+</body>
+</html>
